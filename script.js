@@ -1,4 +1,4 @@
-// ===== Navbar Scroll Effect =====
+// ===== Navbar Background on Scroll =====
 const navbar = document.getElementById('navbar');
 
 window.addEventListener('scroll', () => {
@@ -18,7 +18,6 @@ mobileToggle.addEventListener('click', () => {
     mobileToggle.classList.toggle('active');
 });
 
-// Close mobile menu on link click
 document.querySelectorAll('.mobile-menu .nav-link').forEach(link => {
     link.addEventListener('click', () => {
         mobileMenu.classList.remove('open');
@@ -26,22 +25,20 @@ document.querySelectorAll('.mobile-menu .nav-link').forEach(link => {
     });
 });
 
-// ===== Active Navigation Link =====
+// ===== Active Navigation Link on Scroll =====
 const sections = document.querySelectorAll('section[id]');
-const navLinks = document.querySelectorAll('.nav-links .nav-link');
+const navLinks = document.querySelectorAll('.nav-links .nav-link:not(.btn-nav)');
 
 function updateActiveNav() {
-    const scrollPosition = window.scrollY + 100;
-
+    const scrollY = window.scrollY + 120;
     sections.forEach(section => {
-        const sectionTop = section.offsetTop;
-        const sectionHeight = section.offsetHeight;
-        const sectionId = section.getAttribute('id');
-
-        if (scrollPosition >= sectionTop && scrollPosition < sectionTop + sectionHeight) {
+        const top = section.offsetTop;
+        const height = section.offsetHeight;
+        const id = section.getAttribute('id');
+        if (scrollY >= top && scrollY < top + height) {
             navLinks.forEach(link => {
                 link.classList.remove('active');
-                if (link.getAttribute('href') === `#${sectionId}`) {
+                if (link.getAttribute('href') === `#${id}`) {
                     link.classList.add('active');
                 }
             });
@@ -57,7 +54,6 @@ const portfolioCards = document.querySelectorAll('.portfolio-card');
 
 filterBtns.forEach(btn => {
     btn.addEventListener('click', () => {
-        // Update active button
         filterBtns.forEach(b => b.classList.remove('active'));
         btn.classList.add('active');
 
@@ -66,7 +62,7 @@ filterBtns.forEach(btn => {
         portfolioCards.forEach(card => {
             if (filter === 'all' || card.getAttribute('data-category') === filter) {
                 card.classList.remove('hidden');
-                card.style.animation = 'fadeInUp 0.5s ease forwards';
+                card.style.animation = 'fadeIn 0.4s ease forwards';
             } else {
                 card.classList.add('hidden');
             }
@@ -74,60 +70,34 @@ filterBtns.forEach(btn => {
     });
 });
 
-// ===== Scroll Animations (Intersection Observer) =====
-function addScrollAnimations() {
-    const animatedElements = document.querySelectorAll(
-        '.service-card, .skill-item, .timeline-item, .portfolio-card, .cert-card, .testimonial-card, .highlight-card, .contact-item, .about-text, .about-skills, .why-hire-content, .why-hire-highlights'
+// ===== Scroll Animations =====
+function initScrollAnimations() {
+    const elements = document.querySelectorAll(
+        '.service-card, .exp-card, .portfolio-card, .cert-card, .testimonial-card, .why-point, .contact-item, .hero-content, .hero-visual, .why-content, .why-visual, .cta-box, .section-header-row, .section-header-center'
     );
 
-    animatedElements.forEach(el => {
-        el.classList.add('fade-in');
-    });
+    elements.forEach(el => el.classList.add('fade-up'));
 
     const observer = new IntersectionObserver(
         (entries) => {
-            entries.forEach(entry => {
+            entries.forEach((entry, i) => {
                 if (entry.isIntersecting) {
-                    entry.target.classList.add('visible');
+                    setTimeout(() => {
+                        entry.target.classList.add('visible');
+                    }, i * 60);
                     observer.unobserve(entry.target);
                 }
             });
         },
-        { threshold: 0.1, rootMargin: '0px 0px -50px 0px' }
+        { threshold: 0.08, rootMargin: '0px 0px -40px 0px' }
     );
 
-    animatedElements.forEach(el => observer.observe(el));
+    elements.forEach(el => observer.observe(el));
 }
 
-addScrollAnimations();
+initScrollAnimations();
 
-// ===== Skill Bar Animation =====
-function animateSkillBars() {
-    const bars = document.querySelectorAll('.bar-fill');
-
-    const observer = new IntersectionObserver(
-        (entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    const bar = entry.target;
-                    const width = bar.style.width;
-                    bar.style.width = '0';
-                    setTimeout(() => {
-                        bar.style.width = width;
-                    }, 200);
-                    observer.unobserve(bar);
-                }
-            });
-        },
-        { threshold: 0.5 }
-    );
-
-    bars.forEach(bar => observer.observe(bar));
-}
-
-animateSkillBars();
-
-// ===== Stat Counter Animation =====
+// ===== Counter Animation =====
 function animateCounters() {
     const statNumbers = document.querySelectorAll('.stat-number');
 
@@ -143,18 +113,17 @@ function animateCounters() {
                         const target = parseInt(match[1]);
                         const suffix = text.replace(match[1], '');
                         let current = 0;
-                        const increment = Math.ceil(target / 40);
-                        const duration = 1000;
-                        const step = duration / (target / increment);
+                        const step = Math.max(1, Math.ceil(target / 40));
+                        const interval = 30;
 
                         const counter = setInterval(() => {
-                            current += increment;
+                            current += step;
                             if (current >= target) {
                                 current = target;
                                 clearInterval(counter);
                             }
                             el.textContent = current + suffix;
-                        }, step);
+                        }, interval);
                     }
 
                     observer.unobserve(el);
@@ -169,56 +138,46 @@ function animateCounters() {
 
 animateCounters();
 
-// ===== Contact Form =====
+// ===== Contact Form Handling =====
 const contactForm = document.getElementById('contactForm');
+if (contactForm) {
+    contactForm.addEventListener('submit', (e) => {
+        e.preventDefault();
 
-contactForm.addEventListener('submit', (e) => {
-    e.preventDefault();
+        const btn = contactForm.querySelector('button[type="submit"]');
+        const originalText = btn.innerHTML;
+        btn.innerHTML = 'Message Sent! &#10003;';
+        btn.style.background = '#27ae60';
 
-    const formData = new FormData(contactForm);
-    const data = Object.fromEntries(formData);
+        setTimeout(() => {
+            btn.innerHTML = originalText;
+            btn.style.background = '';
+            contactForm.reset();
+        }, 3000);
+    });
+}
 
-    // Show success feedback
-    const btn = contactForm.querySelector('button[type="submit"]');
-    const originalText = btn.textContent;
-    btn.textContent = 'Message Sent!';
-    btn.style.background = '#4CAF50';
-
-    setTimeout(() => {
-        btn.textContent = originalText;
-        btn.style.background = '';
-        contactForm.reset();
-    }, 3000);
-});
-
-// ===== Smooth Scroll for Anchor Links =====
+// ===== Smooth Scroll =====
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function (e) {
         e.preventDefault();
         const target = document.querySelector(this.getAttribute('href'));
         if (target) {
-            const offset = 80;
-            const targetPosition = target.offsetTop - offset;
+            const offset = 90;
             window.scrollTo({
-                top: targetPosition,
+                top: target.offsetTop - offset,
                 behavior: 'smooth'
             });
         }
     });
 });
 
-// ===== Fade In Up Animation Keyframes (injected via JS) =====
+// ===== Inject keyframe animation =====
 const style = document.createElement('style');
 style.textContent = `
-    @keyframes fadeInUp {
-        from {
-            opacity: 0;
-            transform: translateY(20px);
-        }
-        to {
-            opacity: 1;
-            transform: translateY(0);
-        }
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(16px); }
+        to { opacity: 1; transform: translateY(0); }
     }
 `;
 document.head.appendChild(style);

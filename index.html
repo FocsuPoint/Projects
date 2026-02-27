@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sangiitaa — Interior Designer • Fine Artist • Vastu Consultant</title>
+    <title>Sangiitaa — Interior Designer &bull; Fine Artist &bull; Vastu Consultant</title>
     <link rel="stylesheet" href="styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,7 +12,7 @@
 <body>
     <!-- Navigation -->
     <nav class="navbar" id="navbar">
-        <div class="nav-container">
+        <div class="nav-pill">
             <div class="nav-links left">
                 <a href="#home" class="nav-link active">Home</a>
                 <a href="#about" class="nav-link">About</a>
@@ -22,7 +22,7 @@
             <div class="nav-links right">
                 <a href="#portfolio" class="nav-link">Portfolio</a>
                 <a href="#experience" class="nav-link">Experience</a>
-                <a href="#contact" class="nav-link">Contact</a>
+                <a href="#contact" class="nav-link btn-nav">Contact Me</a>
             </div>
             <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
                 <span></span>
@@ -42,113 +42,59 @@
 
     <!-- Hero Section -->
     <section class="hero" id="home">
-        <div class="hero-container">
-            <div class="hero-content">
-                <p class="hero-greeting">Hello, I'm</p>
-                <h1 class="hero-name">Sangiitaa</h1>
-                <p class="hero-title">Interior Designer &bull; Fine Artist &bull; Vastu Consultant</p>
-                <p class="hero-description">Creative powerhouse blending intuitive design with spatial energy principles. Founder of <strong>Soul Space by Sangiitaa</strong> — transforming spaces into harmonious sanctuaries through art, design, and Vastu wisdom.</p>
-                <div class="hero-stats">
-                    <div class="stat">
-                        <span class="stat-number">10+</span>
-                        <span class="stat-label">Years of Experience</span>
-                    </div>
-                    <div class="stat">
-                        <span class="stat-number">50+</span>
-                        <span class="stat-label">Projects Completed</span>
-                    </div>
-                    <div class="stat">
-                        <span class="stat-number">3</span>
-                        <span class="stat-label">Countries Worked</span>
-                    </div>
-                </div>
-                <div class="hero-buttons">
-                    <a href="#portfolio" class="btn btn-primary">View My Work</a>
-                    <a href="#contact" class="btn btn-outline">Let's Talk</a>
-                </div>
-            </div>
-            <div class="hero-visual">
-                <div class="hero-image-frame">
-                    <div class="hero-avatar">
-                        <div class="avatar-placeholder">
-                            <span class="avatar-initial">S</span>
-                            <span class="avatar-tagline">Soul Space</span>
-                        </div>
-                    </div>
-                    <div class="floating-badge badge-1">
-                        <span class="badge-icon">&#9670;</span>
-                        <span>AutoCAD</span>
-                    </div>
-                    <div class="floating-badge badge-2">
-                        <span class="badge-icon">&#9733;</span>
-                        <span>Vastu Expert</span>
-                    </div>
-                    <div class="floating-badge badge-3">
-                        <span class="badge-icon">&#9998;</span>
-                        <span>Fine Arts</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="hero-scroll">
-            <span>Scroll Down</span>
-            <div class="scroll-line"></div>
-        </div>
-    </section>
-
-    <!-- About Section -->
-    <section class="about" id="about">
         <div class="container">
-            <div class="section-header">
-                <span class="section-tag">About Me</span>
-                <h2 class="section-title">Bringing Harmony, Beauty &amp;<br>Structure Into Every Space</h2>
-            </div>
-            <div class="about-grid">
-                <div class="about-text">
-                    <p class="about-lead">I'm a multifaceted creative professional with a decade-long track record spanning design, operations, and visual arts.</p>
-                    <p>From managing administrative processes to transforming interiors and crafting fine art, I bring harmony, beauty, and structure into every project. My international art experience in Brunei and Malaysia, certified MahaVastu consultancy, and fluency in modern design tools add to my versatile edge.</p>
-                    <p>Through <strong>Soul Space by Sangiitaa</strong>, I offer bespoke interior design solutions combining aesthetic sensibility and Vastu alignment — creating spaces that don't just look beautiful, but feel right.</p>
-                    <div class="about-details">
-                        <div class="detail-item">
-                            <span class="detail-label">Location</span>
-                            <span class="detail-value">Delhi &amp; Siliguri, India</span>
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <span class="hero-badge">Hello!</span>
+                    <h1 class="hero-title">I'm <span class="accent">Sangiitaa</span>,<br>Interior Designer &amp;<br>Visual Artist</h1>
+                    <div class="hero-quote">
+                        <div class="quote-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                        <p>"She transformed our home into a peaceful haven. Her Vastu-aligned designs are truly magical."</p>
+                        <span class="quote-author">— Riya S., Delhi</span>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="10">10+</span>
+                            <span class="stat-label">Years<br>Experience</span>
                         </div>
-                        <div class="detail-item">
-                            <span class="detail-label">Education</span>
-                            <span class="detail-value">B.A., Diploma in Fine Arts</span>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="50">50+</span>
+                            <span class="stat-label">Projects<br>Completed</span>
                         </div>
-                        <div class="detail-item">
-                            <span class="detail-label">Specialization</span>
-                            <span class="detail-value">Interior Design &amp; Vastu</span>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="3">3</span>
+                            <span class="stat-label">Countries<br>Worked</span>
                         </div>
                     </div>
+                    <div class="hero-buttons">
+                        <a href="#portfolio" class="btn btn-primary">
+                            View My Work
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10m0 0L9 4m4 4L9 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </a>
+                        <a href="#contact" class="btn btn-dark">Let's Talk</a>
+                    </div>
                 </div>
-                <div class="about-skills">
-                    <h3>Core Competencies</h3>
-                    <div class="skills-grid">
-                        <div class="skill-item">
-                            <div class="skill-icon">&#9634;</div>
-                            <span>Interior Space Planning</span>
+                <div class="hero-visual">
+                    <div class="hero-image-wrapper">
+                        <div class="hero-avatar">
+                            <span class="avatar-letter">S</span>
+                            <span class="avatar-sub">Soul Space</span>
                         </div>
-                        <div class="skill-item">
-                            <div class="skill-icon">&#9678;</div>
-                            <span>MahaVastu Consultancy</span>
+                        <div class="hero-float-card card-1">
+                            <div class="float-icon">&#9998;</div>
+                            <div>
+                                <strong>Fine Arts</strong>
+                                <span>Paintings &amp; Murals</span>
+                            </div>
                         </div>
-                        <div class="skill-item">
-                            <div class="skill-icon">&#9998;</div>
-                            <span>Painting &amp; Sketching</span>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-icon">&#9873;</div>
-                            <span>Mural Design</span>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-icon">&#9881;</div>
-                            <span>AutoCAD &amp; 3D Max</span>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-icon">&#9733;</div>
-                            <span>Client Management</span>
+                        <div class="hero-float-card card-2">
+                            <div class="float-icon">&#9678;</div>
+                            <div>
+                                <strong>Vastu Expert</strong>
+                                <span>MahaVastu Certified</span>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -156,205 +102,175 @@
         </div>
     </section>
 
-    <!-- Services Section -->
+    <!-- Services Section (Light) -->
     <section class="services" id="services">
         <div class="container">
-            <div class="section-header">
-                <span class="section-tag">What I Do</span>
-                <h2 class="section-title">Services I Offer</h2>
-                <p class="section-subtitle">Comprehensive design and consultancy services tailored to bring harmony and beauty into your spaces.</p>
+            <div class="section-header-row">
+                <div>
+                    <span class="section-tag">My Services</span>
+                    <h2 class="section-title">What I <span class="accent">Offer</span></h2>
+                </div>
+                <p class="section-desc">Comprehensive design and consultancy services to bring harmony, beauty, and positive energy into your spaces.</p>
             </div>
             <div class="services-grid">
                 <div class="service-card">
-                    <div class="service-number">01</div>
-                    <div class="service-icon">
-                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
-                            <rect x="4" y="8" width="32" height="24" rx="2" stroke="currentColor" stroke-width="2"/>
-                            <line x1="4" y1="20" x2="36" y2="20" stroke="currentColor" stroke-width="2"/>
-                            <line x1="20" y1="8" x2="20" y2="32" stroke="currentColor" stroke-width="2"/>
-                        </svg>
+                    <div class="service-img" style="background: linear-gradient(135deg, #d4a574 0%, #c4956a 100%);">
+                        <div class="service-img-content">
+                            <svg width="48" height="48" viewBox="0 0 48 48" fill="none"><rect x="6" y="10" width="36" height="28" rx="3" stroke="white" stroke-width="2.5"/><line x1="6" y1="24" x2="42" y2="24" stroke="white" stroke-width="2"/><line x1="24" y1="10" x2="24" y2="38" stroke="white" stroke-width="2"/></svg>
+                        </div>
                     </div>
-                    <h3>Interior Design</h3>
-                    <p>Bespoke residential and commercial interior design solutions using AutoCAD and 3D Max. From concept to execution.</p>
+                    <div class="service-body">
+                        <h3>Interior Design</h3>
+                        <p>Bespoke residential &amp; commercial interior design using AutoCAD and 3D Max, from concept to execution.</p>
+                        <a href="#contact" class="service-link">Learn More &rarr;</a>
+                    </div>
                 </div>
                 <div class="service-card">
-                    <div class="service-number">02</div>
-                    <div class="service-icon">
-                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
-                            <circle cx="20" cy="20" r="16" stroke="currentColor" stroke-width="2"/>
-                            <circle cx="20" cy="20" r="8" stroke="currentColor" stroke-width="2"/>
-                            <circle cx="20" cy="20" r="2" fill="currentColor"/>
-                            <line x1="20" y1="4" x2="20" y2="12" stroke="currentColor" stroke-width="2"/>
-                            <line x1="20" y1="28" x2="20" y2="36" stroke="currentColor" stroke-width="2"/>
-                            <line x1="4" y1="20" x2="12" y2="20" stroke="currentColor" stroke-width="2"/>
-                            <line x1="28" y1="20" x2="36" y2="20" stroke="currentColor" stroke-width="2"/>
-                        </svg>
+                    <div class="service-img" style="background: linear-gradient(135deg, #6b9080 0%, #a4c3b2 100%);">
+                        <div class="service-img-content">
+                            <svg width="48" height="48" viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="18" stroke="white" stroke-width="2.5"/><circle cx="24" cy="24" r="9" stroke="white" stroke-width="2"/><circle cx="24" cy="24" r="3" fill="white"/><line x1="24" y1="6" x2="24" y2="15" stroke="white" stroke-width="2"/><line x1="24" y1="33" x2="24" y2="42" stroke="white" stroke-width="2"/><line x1="6" y1="24" x2="15" y2="24" stroke="white" stroke-width="2"/><line x1="33" y1="24" x2="42" y2="24" stroke="white" stroke-width="2"/></svg>
+                        </div>
                     </div>
-                    <h3>Vastu Consultancy</h3>
-                    <p>Certified MahaVastu surveying and consultancy to transform space energy, improve flow, and align environments with well-being.</p>
+                    <div class="service-body">
+                        <h3>Vastu Consultancy</h3>
+                        <p>Certified MahaVastu surveying to transform space energy and align environments with well-being.</p>
+                        <a href="#contact" class="service-link">Learn More &rarr;</a>
+                    </div>
                 </div>
                 <div class="service-card">
-                    <div class="service-number">03</div>
-                    <div class="service-icon">
-                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
-                            <path d="M8 32L14 18L20 24L28 10L34 16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                            <circle cx="8" cy="32" r="2" fill="currentColor"/>
-                            <circle cx="34" cy="16" r="2" fill="currentColor"/>
-                        </svg>
+                    <div class="service-img" style="background: linear-gradient(135deg, #7c6f9f 0%, #9b8ec4 100%);">
+                        <div class="service-img-content">
+                            <svg width="48" height="48" viewBox="0 0 48 48" fill="none"><path d="M10 38L18 22L24 30L34 14L40 20" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="38" r="3" fill="white"/><circle cx="40" cy="20" r="3" fill="white"/></svg>
+                        </div>
                     </div>
-                    <h3>Fine Arts &amp; Murals</h3>
-                    <p>Commissioned artworks, murals, paintings, and bespoke visual pieces for private and public spaces. International experience.</p>
+                    <div class="service-body">
+                        <h3>Fine Arts &amp; Murals</h3>
+                        <p>Commissioned artworks, murals, paintings for private and public spaces. International experience.</p>
+                        <a href="#contact" class="service-link">Learn More &rarr;</a>
+                    </div>
                 </div>
                 <div class="service-card">
-                    <div class="service-number">04</div>
-                    <div class="service-icon">
-                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
-                            <path d="M20 6L24 14H32L26 20L28 28L20 24L12 28L14 20L8 14H16L20 6Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
-                        </svg>
-                    </div>
-                    <h3>Space Harmony Design</h3>
-                    <p>Integrating Vastu principles with modern interior aesthetics to create spaces that promote wellness, balance, and positive energy.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Why Hire Me Section -->
-    <section class="why-hire">
-        <div class="container">
-            <div class="why-hire-grid">
-                <div class="why-hire-content">
-                    <span class="section-tag">Why Choose Me</span>
-                    <h2 class="section-title">Designing Spaces That<br>Feel Like <em>Home</em></h2>
-                    <p>I don't just design interiors — I create experiences. With a unique combination of artistic talent, Vastu expertise, and over a decade of professional experience, I deliver spaces that are both beautiful and energetically aligned.</p>
-                    <div class="why-stats">
-                        <div class="why-stat">
-                            <div class="why-stat-bar">
-                                <div class="bar-fill" style="width: 95%"></div>
-                            </div>
-                            <div class="why-stat-info">
-                                <span>Interior Design &amp; Space Planning</span>
-                                <span>95%</span>
-                            </div>
-                        </div>
-                        <div class="why-stat">
-                            <div class="why-stat-bar">
-                                <div class="bar-fill" style="width: 90%"></div>
-                            </div>
-                            <div class="why-stat-info">
-                                <span>Fine Arts &amp; Murals</span>
-                                <span>90%</span>
-                            </div>
-                        </div>
-                        <div class="why-stat">
-                            <div class="why-stat-bar">
-                                <div class="bar-fill" style="width: 88%"></div>
-                            </div>
-                            <div class="why-stat-info">
-                                <span>Vastu Consultancy</span>
-                                <span>88%</span>
-                            </div>
-                        </div>
-                        <div class="why-stat">
-                            <div class="why-stat-bar">
-                                <div class="bar-fill" style="width: 92%"></div>
-                            </div>
-                            <div class="why-stat-info">
-                                <span>Client Management</span>
-                                <span>92%</span>
-                            </div>
+                    <div class="service-img" style="background: linear-gradient(135deg, #c9ada7 0%, #9a8c98 100%);">
+                        <div class="service-img-content">
+                            <svg width="48" height="48" viewBox="0 0 48 48" fill="none"><path d="M24 8L29 18H38L31 24L33 34L24 29L15 34L17 24L10 18H19L24 8Z" stroke="white" stroke-width="2.5" stroke-linejoin="round"/></svg>
                         </div>
                     </div>
-                </div>
-                <div class="why-hire-highlights">
-                    <div class="highlight-card">
-                        <span class="highlight-number">10+</span>
-                        <span class="highlight-text">Years of creative &amp; professional experience</span>
-                    </div>
-                    <div class="highlight-card">
-                        <span class="highlight-number">3</span>
-                        <span class="highlight-text">Countries — India, Brunei, Malaysia</span>
-                    </div>
-                    <div class="highlight-card">
-                        <span class="highlight-number">6+</span>
-                        <span class="highlight-text">Professional certifications &amp; diplomas</span>
-                    </div>
-                    <div class="highlight-card">
-                        <span class="highlight-number">100%</span>
-                        <span class="highlight-text">Dedication to client satisfaction</span>
+                    <div class="service-body">
+                        <h3>Space Harmony</h3>
+                        <p>Vastu-integrated interior aesthetics for spaces that promote wellness, balance, and positive energy.</p>
+                        <a href="#contact" class="service-link">Learn More &rarr;</a>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Experience Section -->
+    <!-- Experience Section (Light) -->
     <section class="experience" id="experience">
         <div class="container">
-            <div class="section-header">
-                <span class="section-tag">My Journey</span>
-                <h2 class="section-title">Work Experience</h2>
+            <div class="section-header-row">
+                <div>
+                    <span class="section-tag">Experience</span>
+                    <h2 class="section-title">Work <span class="accent">Experience</span></h2>
+                </div>
+                <p class="section-desc">A decade of creative and professional journey across design, art, and operations.</p>
             </div>
-            <div class="timeline">
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <span class="timeline-date">2022 — Present</span>
-                        <h3>Founder — Soul Space by Sangiitaa</h3>
-                        <p class="timeline-role">Interior Designer &bull; Vastu Consultant &bull; Visual Artist</p>
-                        <ul>
-                            <li>Provide bespoke interior design solutions combining aesthetic sensibility and Vastu alignment</li>
-                            <li>Offer personalized consultancy on space energy transformation and design flow</li>
-                            <li>Execute residential and commercial design projects using AutoCAD and 3D Max</li>
-                        </ul>
+            <div class="exp-grid">
+                <div class="exp-card">
+                    <div class="exp-top">
+                        <span class="exp-date">2022 — Present</span>
+                        <span class="exp-badge">Current</span>
                     </div>
+                    <h3>Founder — Soul Space by Sangiitaa</h3>
+                    <p class="exp-role">Interior Designer &bull; Vastu Consultant &bull; Visual Artist</p>
+                    <p>Bespoke interior design solutions combining aesthetic sensibility and Vastu alignment. Residential and commercial projects using AutoCAD and 3D Max.</p>
                 </div>
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <span class="timeline-date">2015 — 2018</span>
-                        <h3>Freelance Artist</h3>
-                        <p class="timeline-role">Brunei &amp; Malaysia</p>
-                        <ul>
-                            <li>Delivered commissioned artworks, murals, and bespoke visual pieces for private and public spaces</li>
-                            <li>Built an international art clientele and conducted workshops</li>
-                        </ul>
+                <div class="exp-card">
+                    <div class="exp-top">
+                        <span class="exp-date">2015 — 2018</span>
                     </div>
+                    <h3>Freelance Artist</h3>
+                    <p class="exp-role">Brunei &amp; Malaysia</p>
+                    <p>Commissioned artworks, murals, and bespoke visual pieces for private and public spaces. Built international art clientele and conducted workshops.</p>
                 </div>
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <span class="timeline-date">2011 — 2014</span>
-                        <h3>Administrative Assistant</h3>
-                        <p class="timeline-role">Surendra Institute of Engineering &amp; Management</p>
-                        <ul>
-                            <li>Managed academic admin functions, staff liaisons, and scheduling</li>
-                        </ul>
+                <div class="exp-card">
+                    <div class="exp-top">
+                        <span class="exp-date">2011 — 2014</span>
                     </div>
+                    <h3>Administrative Assistant</h3>
+                    <p class="exp-role">Surendra Institute of Engineering &amp; Management</p>
+                    <p>Managed academic admin functions, staff liaisons, and scheduling.</p>
                 </div>
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <span class="timeline-date">2007 — 2011</span>
-                        <h3>Operations Executive</h3>
-                        <p class="timeline-role">Bajaj Capital Ltd. &bull; Religare Insurance &bull; Bajaj Allianz Life Insurance</p>
-                        <ul>
-                            <li>Processed documentation and customer operations within the investment vertical</li>
-                            <li>Supported underwriting, claims handling, and client servicing</li>
-                        </ul>
+                <div class="exp-card">
+                    <div class="exp-top">
+                        <span class="exp-date">2007 — 2011</span>
                     </div>
+                    <h3>Operations Executive</h3>
+                    <p class="exp-role">Bajaj Capital &bull; Religare Insurance &bull; Bajaj Allianz</p>
+                    <p>Documentation processing, customer operations, underwriting, claims handling, and client servicing across insurance and investment verticals.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Portfolio Section -->
+    <!-- Why Hire Me Section (Dark) -->
+    <section class="why-hire" id="about">
+        <div class="container">
+            <div class="why-grid">
+                <div class="why-visual">
+                    <div class="why-image-box">
+                        <div class="why-avatar">
+                            <span class="why-letter">S</span>
+                        </div>
+                        <div class="why-float-stat">
+                            <span class="wf-number">10+</span>
+                            <span class="wf-text">Years of<br>Experience</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="why-content">
+                    <span class="section-tag light">Why Choose Me</span>
+                    <h2 class="section-title light">Why You Should<br><span class="accent">Hire Me</span></h2>
+                    <p class="why-desc">I don't just design interiors — I create experiences. With artistic talent, Vastu expertise, and over a decade of professional experience, I deliver spaces that are both beautiful and energetically aligned.</p>
+                    <div class="why-points">
+                        <div class="why-point">
+                            <div class="point-icon">&#10003;</div>
+                            <div>
+                                <strong>International Experience</strong>
+                                <p>Worked across India, Brunei, and Malaysia with diverse clientele.</p>
+                            </div>
+                        </div>
+                        <div class="why-point">
+                            <div class="point-icon">&#10003;</div>
+                            <div>
+                                <strong>Certified MahaVastu Consultant</strong>
+                                <p>Transform space energy and design flow with scientific Vastu principles.</p>
+                            </div>
+                        </div>
+                        <div class="why-point">
+                            <div class="point-icon">&#10003;</div>
+                            <div>
+                                <strong>Multidisciplinary Creative</strong>
+                                <p>From fine art to AutoCAD floor plans — a truly versatile edge.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-primary">
+                        Hire Me
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10m0 0L9 4m4 4L9 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section (Light) -->
     <section class="portfolio" id="portfolio">
         <div class="container">
-            <div class="section-header">
+            <div class="section-header-center">
                 <span class="section-tag">My Work</span>
-                <h2 class="section-title">Featured Projects</h2>
-                <p class="section-subtitle">A curated selection of my interior design, Vastu consultancy, and fine art projects.</p>
+                <h2 class="section-title">Featured <span class="accent">Projects</span></h2>
+                <p class="section-desc center">A curated selection of my interior design, Vastu consultancy, and fine art projects.</p>
             </div>
             <div class="portfolio-filters">
                 <button class="filter-btn active" data-filter="all">All Work</button>
@@ -364,56 +280,119 @@
             </div>
             <div class="portfolio-grid">
                 <div class="portfolio-card" data-category="interior">
-                    <div class="portfolio-image" style="background: linear-gradient(135deg, #d4a574, #c4956a);">
-                        <div class="portfolio-overlay">
-                            <span class="portfolio-tag">Interior Design</span>
-                            <h3>Modern Living Room Transformation</h3>
-                            <p>Complete residential redesign with Vastu-aligned furniture placement and earthy tones.</p>
+                    <div class="portfolio-img" style="background: linear-gradient(135deg, #d4a574, #e8c9a0);">
+                        <div class="portfolio-img-inner">
+                            <svg width="60" height="60" viewBox="0 0 60 60" fill="none" opacity="0.4"><rect x="8" y="14" width="44" height="32" rx="4" stroke="white" stroke-width="2"/><line x1="8" y1="30" x2="52" y2="30" stroke="white" stroke-width="2"/><line x1="30" y1="14" x2="30" y2="46" stroke="white" stroke-width="2"/></svg>
                         </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <span class="portfolio-cat">Interior Design</span>
+                        <h3>Modern Living Room Transformation</h3>
+                        <p>Complete residential redesign with Vastu-aligned furniture placement.</p>
                     </div>
                 </div>
                 <div class="portfolio-card" data-category="art">
-                    <div class="portfolio-image" style="background: linear-gradient(135deg, #7c6f9f, #9b8ec4);">
-                        <div class="portfolio-overlay">
-                            <span class="portfolio-tag">Fine Arts</span>
-                            <h3>Commissioned Mural — Brunei</h3>
-                            <p>Large-scale mural artwork for a private villa in Brunei, inspired by nature and spiritual harmony.</p>
+                    <div class="portfolio-img" style="background: linear-gradient(135deg, #7c6f9f, #b8a9d4);">
+                        <div class="portfolio-img-inner">
+                            <svg width="60" height="60" viewBox="0 0 60 60" fill="none" opacity="0.4"><path d="M12 48L20 28L30 38L42 18L50 26" stroke="white" stroke-width="2.5" stroke-linecap="round"/></svg>
                         </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <span class="portfolio-cat">Fine Arts</span>
+                        <h3>Commissioned Mural — Brunei</h3>
+                        <p>Large-scale mural for a private villa, inspired by nature and harmony.</p>
                     </div>
                 </div>
                 <div class="portfolio-card" data-category="vastu">
-                    <div class="portfolio-image" style="background: linear-gradient(135deg, #6b9080, #a4c3b2);">
-                        <div class="portfolio-overlay">
-                            <span class="portfolio-tag">Vastu Consultancy</span>
-                            <h3>Commercial Space Energy Audit</h3>
-                            <p>Complete MahaVastu survey and transformation plan for a corporate office in Delhi.</p>
+                    <div class="portfolio-img" style="background: linear-gradient(135deg, #6b9080, #a4c3b2);">
+                        <div class="portfolio-img-inner">
+                            <svg width="60" height="60" viewBox="0 0 60 60" fill="none" opacity="0.4"><circle cx="30" cy="30" r="22" stroke="white" stroke-width="2"/><circle cx="30" cy="30" r="10" stroke="white" stroke-width="2"/><circle cx="30" cy="30" r="3" fill="white"/></svg>
                         </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <span class="portfolio-cat">Vastu Consultancy</span>
+                        <h3>Commercial Space Energy Audit</h3>
+                        <p>MahaVastu survey and transformation for a corporate office in Delhi.</p>
                     </div>
                 </div>
                 <div class="portfolio-card" data-category="interior">
-                    <div class="portfolio-image" style="background: linear-gradient(135deg, #c9ada7, #9a8c98);">
-                        <div class="portfolio-overlay">
-                            <span class="portfolio-tag">Interior Design</span>
-                            <h3>Boutique Hotel Suite Design</h3>
-                            <p>Luxury suite interior with 3D Max visualization, blending modern aesthetics with traditional touches.</p>
+                    <div class="portfolio-img" style="background: linear-gradient(135deg, #c9ada7, #dbc4be);">
+                        <div class="portfolio-img-inner">
+                            <svg width="60" height="60" viewBox="0 0 60 60" fill="none" opacity="0.4"><rect x="10" y="16" width="40" height="28" rx="4" stroke="white" stroke-width="2"/><path d="M10 34h40" stroke="white" stroke-width="2"/></svg>
                         </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <span class="portfolio-cat">Interior Design</span>
+                        <h3>Boutique Hotel Suite Design</h3>
+                        <p>Luxury suite with 3D Max visualization and traditional touches.</p>
                     </div>
                 </div>
                 <div class="portfolio-card" data-category="art">
-                    <div class="portfolio-image" style="background: linear-gradient(135deg, #ddb892, #b08968);">
-                        <div class="portfolio-overlay">
-                            <span class="portfolio-tag">Fine Arts</span>
-                            <h3>Abstract Canvas Series</h3>
-                            <p>A collection of abstract paintings exploring color, emotion, and spatial energy.</p>
+                    <div class="portfolio-img" style="background: linear-gradient(135deg, #ddb892, #c4956a);">
+                        <div class="portfolio-img-inner">
+                            <svg width="60" height="60" viewBox="0 0 60 60" fill="none" opacity="0.4"><circle cx="30" cy="30" r="20" stroke="white" stroke-width="2"/><path d="M22 22l16 16M38 22L22 38" stroke="white" stroke-width="2"/></svg>
                         </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <span class="portfolio-cat">Fine Arts</span>
+                        <h3>Abstract Canvas Series</h3>
+                        <p>A collection exploring color, emotion, and spatial energy.</p>
                     </div>
                 </div>
                 <div class="portfolio-card" data-category="vastu">
-                    <div class="portfolio-image" style="background: linear-gradient(135deg, #588b8b, #78a5a3);">
-                        <div class="portfolio-overlay">
-                            <span class="portfolio-tag">Vastu &amp; Design</span>
-                            <h3>Residential Vastu Redesign</h3>
-                            <p>Vastu-integrated home makeover bringing positive energy flow and aesthetic harmony.</p>
+                    <div class="portfolio-img" style="background: linear-gradient(135deg, #588b8b, #78a5a3);">
+                        <div class="portfolio-img-inner">
+                            <svg width="60" height="60" viewBox="0 0 60 60" fill="none" opacity="0.4"><path d="M30 10L36 22H46L38 30L40 42L30 36L20 42L22 30L14 22H24L30 10Z" stroke="white" stroke-width="2"/></svg>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <span class="portfolio-cat">Vastu &amp; Design</span>
+                        <h3>Residential Vastu Redesign</h3>
+                        <p>Home makeover for positive energy flow and aesthetic harmony.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section (Dark) -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header-center">
+                <span class="section-tag light">Testimonials</span>
+                <h2 class="section-title light">What <span class="accent">Clients Say</span></h2>
+            </div>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <div class="testi-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p>"Sangiitaa transformed our home into a peaceful haven. Her understanding of Vastu combined with her incredible design eye made all the difference. Truly magical!"</p>
+                    <div class="testi-author">
+                        <div class="testi-avatar">R</div>
+                        <div>
+                            <strong>Riya Sharma</strong>
+                            <span>Homeowner, Delhi</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testi-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p>"The mural she created for our space in Brunei was breathtaking. Sangiitaa brings emotion and energy into every piece of art. Highly recommended!"</p>
+                    <div class="testi-author">
+                        <div class="testi-avatar">A</div>
+                        <div>
+                            <strong>Ahmad Bin Hassan</strong>
+                            <span>Art Collector, Brunei</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testi-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p>"Our office energy completely shifted after her Vastu consultation. The space feels more productive and inviting. Both professional and deeply intuitive."</p>
+                    <div class="testi-author">
+                        <div class="testi-avatar">P</div>
+                        <div>
+                            <strong>Pradeep Agarwal</strong>
+                            <span>CEO, Tech Startup</span>
                         </div>
                     </div>
                 </div>
@@ -421,12 +400,68 @@
         </div>
     </section>
 
-    <!-- Certifications Section -->
+    <!-- CTA / Project Section (Light) -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-box">
+                <div class="cta-text">
+                    <h2>Have a project idea? Let's<br>transform your <span class="accent">space</span> together!</h2>
+                    <p>Whether it's interior design, Vastu alignment, or bespoke art — I'd love to hear from you.</p>
+                </div>
+                <div class="cta-form-wrap">
+                    <input type="email" placeholder="Enter your email" class="cta-input">
+                    <button class="btn btn-primary">Get In Touch</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Marquee / Skills Band -->
+    <section class="marquee-section">
+        <div class="marquee-track">
+            <div class="marquee-content">
+                <span>Interior Design</span>
+                <span class="marquee-dot">&#9670;</span>
+                <span>AutoCAD</span>
+                <span class="marquee-dot">&#9670;</span>
+                <span>3D Max</span>
+                <span class="marquee-dot">&#9670;</span>
+                <span>Vastu Consultancy</span>
+                <span class="marquee-dot">&#9670;</span>
+                <span>Fine Arts</span>
+                <span class="marquee-dot">&#9670;</span>
+                <span>Mural Design</span>
+                <span class="marquee-dot">&#9670;</span>
+                <span>Space Harmony</span>
+                <span class="marquee-dot">&#9670;</span>
+                <span>Wellness Design</span>
+                <span class="marquee-dot">&#9670;</span>
+                <span>Interior Design</span>
+                <span class="marquee-dot">&#9670;</span>
+                <span>AutoCAD</span>
+                <span class="marquee-dot">&#9670;</span>
+                <span>3D Max</span>
+                <span class="marquee-dot">&#9670;</span>
+                <span>Vastu Consultancy</span>
+                <span class="marquee-dot">&#9670;</span>
+                <span>Fine Arts</span>
+                <span class="marquee-dot">&#9670;</span>
+                <span>Mural Design</span>
+                <span class="marquee-dot">&#9670;</span>
+                <span>Space Harmony</span>
+                <span class="marquee-dot">&#9670;</span>
+                <span>Wellness Design</span>
+                <span class="marquee-dot">&#9670;</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section (Light) -->
     <section class="certifications">
         <div class="container">
-            <div class="section-header">
+            <div class="section-header-center">
                 <span class="section-tag">Credentials</span>
-                <h2 class="section-title">Certifications &amp; Education</h2>
+                <h2 class="section-title">Certifications &amp; <span class="accent">Education</span></h2>
             </div>
             <div class="cert-grid">
                 <div class="cert-card">
@@ -440,12 +475,12 @@
                     <p>MahaVastu Academy</p>
                 </div>
                 <div class="cert-card">
-                    <div class="cert-year">2015–17</div>
-                    <h3>University Diploma in Fine Arts</h3>
+                    <div class="cert-year">2015 – 17</div>
+                    <h3>Diploma in Fine Arts</h3>
                     <p>Raja Man Singh Tomar University</p>
                 </div>
                 <div class="cert-card">
-                    <div class="cert-year">2005–08</div>
+                    <div class="cert-year">2005 – 08</div>
                     <h3>Bachelor of Arts</h3>
                     <p>North Bengal University</p>
                 </div>
@@ -455,7 +490,7 @@
                     <p>Bangiya Sangit Parisad</p>
                 </div>
                 <div class="cert-card">
-                    <div class="cert-year">2005–06</div>
+                    <div class="cert-year">2005 – 06</div>
                     <h3>Diploma in Air Hostess Training</h3>
                     <p>Frankfinn Institute</p>
                 </div>
@@ -463,143 +498,57 @@
         </div>
     </section>
 
-    <!-- Testimonials Section -->
-    <section class="testimonials">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">Testimonials</span>
-                <h2 class="section-title">What Clients Say</h2>
-            </div>
-            <div class="testimonial-grid">
-                <div class="testimonial-card">
-                    <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-                    <p>"Sangiitaa transformed our home into a peaceful haven. Her understanding of Vastu combined with her incredible design eye made all the difference. Truly a magical experience!"</p>
-                    <div class="testimonial-author">
-                        <div class="author-avatar">R</div>
-                        <div>
-                            <strong>Riya Sharma</strong>
-                            <span>Homeowner, Delhi</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="testimonial-card">
-                    <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-                    <p>"The mural she created for our space in Brunei was breathtaking. Sangiitaa brings emotion and energy into every piece of art. Highly recommended for anyone seeking unique artistry."</p>
-                    <div class="testimonial-author">
-                        <div class="author-avatar">A</div>
-                        <div>
-                            <strong>Ahmad Bin Hassan</strong>
-                            <span>Art Collector, Brunei</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="testimonial-card">
-                    <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-                    <p>"Our office energy completely shifted after her Vastu consultation. The space feels more productive and inviting. Sangiitaa is both professional and deeply intuitive."</p>
-                    <div class="testimonial-author">
-                        <div class="author-avatar">P</div>
-                        <div>
-                            <strong>Pradeep Agarwal</strong>
-                            <span>CEO, Tech Startup</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- CTA Section -->
-    <section class="cta-section">
-        <div class="container">
-            <div class="cta-content">
-                <h2>Have a project in mind?</h2>
-                <p>Let's transform your space into something extraordinary. Whether it's interior design, Vastu alignment, or bespoke art — I'd love to hear from you.</p>
-                <a href="#contact" class="btn btn-primary btn-large">Start a Conversation</a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
+    <!-- Contact Section (Dark) -->
     <section class="contact" id="contact">
         <div class="container">
-            <div class="section-header">
-                <span class="section-tag">Get In Touch</span>
-                <h2 class="section-title">Let's Create Something Beautiful</h2>
-            </div>
             <div class="contact-grid">
                 <div class="contact-info">
-                    <div class="contact-item">
-                        <div class="contact-icon">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/>
-                                <circle cx="12" cy="10" r="3"/>
-                            </svg>
+                    <span class="section-tag light">Get In Touch</span>
+                    <h2 class="section-title light">Let's Create Something<br><span class="accent">Beautiful</span></h2>
+                    <p class="contact-desc">Ready to transform your space? Let's discuss your project over a conversation.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="ci-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            </div>
+                            <span>Delhi &amp; Siliguri, India</span>
                         </div>
-                        <div>
-                            <h4>Location</h4>
-                            <p>Delhi &amp; Siliguri, India</p>
+                        <div class="contact-item">
+                            <div class="ci-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.79 19.79 0 012.12 4.11 2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+                            </div>
+                            <span>+91-9735103675 / 98325-04164</span>
                         </div>
-                    </div>
-                    <div class="contact-item">
-                        <div class="contact-icon">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
-                            </svg>
+                        <div class="contact-item">
+                            <div class="ci-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                            </div>
+                            <span>soulspacebysangiitaa@gmail.com</span>
                         </div>
-                        <div>
-                            <h4>Phone</h4>
-                            <p>+91-9735103675<br>+91-98325-04164</p>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <div class="contact-icon">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
-                                <polyline points="22,6 12,13 2,6"/>
-                            </svg>
-                        </div>
-                        <div>
-                            <h4>Email</h4>
-                            <p>soulspacebysangiitaa@gmail.com</p>
-                        </div>
-                    </div>
-                    <div class="contact-creative-tags">
-                        <span class="creative-tag">Fine Arts</span>
-                        <span class="creative-tag">Murals</span>
-                        <span class="creative-tag">Space Harmony</span>
-                        <span class="creative-tag">Vastu Aesthetics</span>
-                        <span class="creative-tag">Wellness Design</span>
-                        <span class="creative-tag">AutoCAD</span>
-                        <span class="creative-tag">3D Max</span>
                     </div>
                 </div>
                 <form class="contact-form" id="contactForm">
                     <div class="form-row">
                         <div class="form-group">
-                            <label for="name">Your Name</label>
-                            <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                            <input type="text" name="name" placeholder="Your Name" required>
                         </div>
                         <div class="form-group">
-                            <label for="email">Email Address</label>
-                            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                            <input type="email" name="email" placeholder="Your Email" required>
                         </div>
                     </div>
                     <div class="form-group">
-                        <label for="service">Service Interested In</label>
-                        <select id="service" name="service">
-                            <option value="">Select a service</option>
+                        <select name="service">
+                            <option value="">Select a Service</option>
                             <option value="interior">Interior Design</option>
                             <option value="vastu">Vastu Consultancy</option>
                             <option value="art">Fine Arts / Murals</option>
-                            <option value="space-harmony">Space Harmony Design</option>
-                            <option value="other">Other</option>
+                            <option value="space">Space Harmony</option>
                         </select>
                     </div>
                     <div class="form-group">
-                        <label for="message">Your Message</label>
-                        <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+                        <textarea name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
                     </div>
-                    <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+                    <button type="submit" class="btn btn-primary btn-full">Send Message &rarr;</button>
                 </form>
             </div>
         </div>
@@ -608,21 +557,28 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <div class="footer-grid">
+            <div class="footer-top">
                 <div class="footer-brand">
                     <h3 class="footer-logo">Sangiitaa</h3>
                     <p>Interior Designer &bull; Fine Artist &bull; Vastu Consultant</p>
                     <p class="footer-tagline">Transforming spaces into harmonious sanctuaries.</p>
                 </div>
-                <div class="footer-links">
+                <div class="footer-nav">
                     <h4>Quick Links</h4>
                     <a href="#home">Home</a>
-                    <a href="#about">About</a>
                     <a href="#services">Services</a>
                     <a href="#portfolio">Portfolio</a>
+                    <a href="#experience">Experience</a>
                     <a href="#contact">Contact</a>
                 </div>
-                <div class="footer-contact">
+                <div class="footer-services">
+                    <h4>Services</h4>
+                    <a href="#services">Interior Design</a>
+                    <a href="#services">Vastu Consultancy</a>
+                    <a href="#services">Fine Arts &amp; Murals</a>
+                    <a href="#services">Space Harmony</a>
+                </div>
+                <div class="footer-contact-col">
                     <h4>Contact</h4>
                     <p>soulspacebysangiitaa@gmail.com</p>
                     <p>+91-9735103675</p>
